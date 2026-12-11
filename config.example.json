@@ -1,0 +1,17 @@
+{
+  "field_mapping": {
+    "id": "Bug编号",
+    "title": "Bug标题",
+    "module": "所属模块",
+    "steps": "重现步骤",
+    "severity": "严重程度",
+    "resolution": "解决方案"
+  },
+  "llm": {
+    "base_url": "https://api.openai.com/v1",
+    "model": "gpt-4o-mini",
+    "api_key": "",
+    "api_key_env": "OPENAI_API_KEY",
+    "temperature": 0.1
+  }
+}
